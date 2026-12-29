@@ -1,0 +1,15 @@
+R1 → navigation → starter.png
+R2 → inputs signed_rows → preview.png
+R3 → first_pin terminal_trap face_guard two_stars → miss.png
+R4 → limits_hint_and_rewind → brocade.png
+R5 → campaign → complete.png
+R6 → terminal_trap limits_hint_and_rewind → rewind_hint.png
+R7 → progress two_stars → all_patterns.png
+R8 → campaign → weave.png
+R9 → SHA256SUMS → docs/RIGHTS.md
+REJECT R2 order level 01 step 01
+REJECT R2 face/order level 12 step 12
+REJECT R3 settlement level 01 step 01
+REJECT R8 missing row 71
+PASS 9 mappings, 10 recorded cases, 71 verified moves and 4 rejected changes
+Scope: recorded evidence plus graph and movement recomputation. New live GUI, manual review and signed rights not asserted.

@@ -1,0 +1,60 @@
+ORACLE {"cards": 46, "continuable": 83, "edges": 78772, "jam_edges": 3791, "live": 18927, "moves": 71, "states": 50592, "unique_optima": 12}
+EXPECTED ENGINE Godot Engine v4.7.2.stable.official.ed1daf0bf
+RUN starter/main.tscn[120] exit=0
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+RUN reference/main.tscn[120] exit=0
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+RUN starter/inspect.gd exit=0
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+
+STARTER patterns=12 cards=46 checks=76 failures=0
+RUN reference/exhaustive.gd exit=0
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+
+LEVEL {"continuable":2,"edges":27,"jam_edges":0,"level":1,"live":9,"path":"12","signature":"c4286df59cd0fa7ab416ed3aa6bed4adb3a409a1a3dbd37ee4cae3b59a4ab038","states":18}
+LEVEL {"continuable":3,"edges":57,"jam_edges":0,"level":2,"live":19,"path":"212","signature":"edd7c896c6c9b2579c396bb3cb0d15945f7a9ccd3e5c63785400e7a095905eee","states":33}
+LEVEL {"continuable":4,"edges":304,"jam_edges":0,"level":3,"live":76,"path":"1243","signature":"b1149a1f081224983d20487ac5f162cd91fd4287b508011707438cee8ef509d7","states":139}
+LEVEL {"continuable":17,"edges":660,"jam_edges":0,"level":4,"live":165,"path":"43234","signature":"5cf2204119edfeadf1816067b663a9e6a39dc98dc7399926375aea34d2df14d3","states":276}
+LEVEL {"continuable":3,"edges":90,"jam_edges":0,"level":5,"live":30,"path":"321","signature":"5ed604d0f5730af13ed2fe41d3faf881e5cd9f733e0bf040ec55e2ffe2f9a0cb","states":71}
+LEVEL {"continuable":5,"edges":1640,"jam_edges":0,"level":6,"live":410,"path":"43213","signature":"4c79cb72939120f1f47ef528707686fc8ed62109d33008853faf85ec8849096c","states":1001}
+LEVEL {"continuable":6,"edges":6588,"jam_edges":0,"level":7,"live":1647,"path":"231434","signature":"40f127ad7cdaf1c3e8b87a097679e4cd757cefd29a6c4c98e3164aa6623770cd","states":3899}
+LEVEL {"continuable":7,"edges":33548,"jam_edges":0,"level":8,"live":8387,"path":"4214123","signature":"4ca2984ddf9060f47cd41ef1f30634309a0b188dded6c03c3654f086e8d06192","states":22160}
+LEVEL {"continuable":6,"edges":2568,"jam_edges":50,"level":9,"live":642,"path":"413423","signature":"0fac5a26c2328370e91459c04160c739b50e336505df54a2d47dd8368605a844","states":1579}
+LEVEL {"continuable":8,"edges":7284,"jam_edges":177,"level":10,"live":1821,"path":"34213214","signature":"791fc408f15cd8a91bb8784b33fa5dfb9de44fac0d4453a7568c709223e19c80","states":5299}
+LEVEL {"continuable":10,"edges":10396,"jam_edges":191,"level":11,"live":2599,"path":"2211232143","signature":"9d3e628928a896da598b3eace1e82be5d4f9721e216395932d9355a72d747227","states":6921}
+LEVEL {"continuable":12,"edges":15610,"jam_edges":3373,"level":12,"live":3122,"path":"323412313453","signature":"f24b77faad34081120edb2fc9fced7e54eb2dd3a400f7c1cdaf7ed1f9708c536","states":9196}
+GRAPH levels=12 failures=0
+CROSSCHECK 12/12 signed-state graphs and shortest suffixes MATCH
+RUN reference/replay.gd exit=0
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+
+CASE navigation checks_so_far=20 cumulative_failures=0
+CASE inputs checks_so_far=31 cumulative_failures=0
+CASE limits_hint_and_rewind checks_so_far=42 cumulative_failures=0
+CASE two_stars checks_so_far=92 cumulative_failures=0
+CASE signed_rows checks_so_far=116 cumulative_failures=0
+CASE face_guard checks_so_far=133 cumulative_failures=0
+CASE first_pin checks_so_far=201 cumulative_failures=0
+CASE terminal_trap checks_so_far=299 cumulative_failures=0
+CAMPAIGN optimal_steps=71 best_stars=36 sealed=12
+CASE campaign checks_so_far=350 cumulative_failures=0
+DISK synthetic_profile=roundtrip_ok
+CASE progress checks_so_far=365 cumulative_failures=0
+REPLAY cases=10 keys=127 pointer=43 plates=23 checks=366 failures=0
+CAPTURES files=24 size=1600x1000 journal_rows=71 synthetic_profile=OK
+RUN reference/performance.gd exit=0
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+
+RENDER cover frames=12 median_ms=10.183 max_ms=10.933
+RENDER loom frames=12 median_ms=13.405 max_ms=14.272
+RENDER guide frames=12 median_ms=8.059 max_ms=8.895
+RENDER folio frames=12 median_ms=10.794 max_ms=14.566
+RENDER_CHECK failures=0
+SEPARATE DIAGNOSTIC count=6 starter/main.tscn[120], reference/main.tscn[120], starter/inspect.gd, reference/exhaustive.gd, reference/replay.gd, reference/performance.gd
+ERROR: Condition "ret != noErr" is true. Returning: ""
+   at: get_system_ca_certificates (platform/macos/os_macos.mm:1035)
+PASS selvedge | unclassified_engine_diagnostics=0
